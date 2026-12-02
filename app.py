@@ -7,6 +7,7 @@ import streamlit as st
 from bm25_index import load_or_build_bm25
 from chat_service import RERANK, route_and_answer
 from extractor import extract_page_text, get_pdf_info, render_page_png
+from quiz import generate_quiz
 from retrieve import _get_collection, _get_model
 
 st.set_page_config(
@@ -43,7 +44,9 @@ except Exception as exc:
     st.error(f"Could not load textbook indexes: {exc}")
     st.stop()
 
-tab_chat, tab_pdf = st.tabs(["💬 Ask Textbooks / Calculator", "📄 PDF Page Extractor"])
+tab_chat, tab_quiz, tab_pdf = st.tabs(
+    ["💬 Ask Textbooks / Calculator", "📝 Quiz Generator", "📄 PDF Page Extractor"]
+)
 
 with tab_chat:
     with st.form("question_form"):
@@ -136,6 +139,56 @@ with tab_chat:
                         )
                     else:
                         st.info("PDF file not found locally for page preview.")
+
+with tab_quiz:
+    st.caption("Generate grounded multiple-choice practice questions from the textbooks.")
+    with st.form("quiz_form"):
+        quiz_topic = st.text_input(
+            "Topic",
+            placeholder="e.g., Zener diode, Thevenin's Theorem, RC time constant",
+        )
+        num_q = st.slider("Number of questions", min_value=1, max_value=5, value=3)
+        gen_clicked = st.form_submit_button("Generate Quiz", type="primary")
+
+    if gen_clicked:
+        if not quiz_topic.strip():
+            st.warning("Please enter a topic.")
+        else:
+            with st.spinner("Generating quiz from textbook passages..."):
+                try:
+                    st.session_state["last_quiz"] = generate_quiz(
+                        topic=quiz_topic.strip(), num_questions=num_q
+                    )
+                except Exception as exc:
+                    st.error(f"Could not generate quiz: {exc}")
+                    st.stop()
+
+    quiz_data = st.session_state.get("last_quiz")
+    if quiz_data and quiz_data.get("questions"):
+        st.subheader(f"Quiz: {quiz_data['topic']}")
+        user_choices: dict[int, str] = {}
+        for idx, q in enumerate(quiz_data["questions"]):
+            st.markdown(f"**Q{idx + 1}. {q['question']}**")
+            user_choices[idx] = st.radio(
+                f"Select answer for Q{idx + 1}",
+                options=q["options"],
+                key=f"quiz_q_{idx}_{quiz_data['topic']}",
+                label_visibility="collapsed",
+            )
+
+        if st.button("Check Answers"):
+            score = 0
+            for idx, q in enumerate(quiz_data["questions"]):
+                chosen = (user_choices.get(idx) or "")[:1].upper()
+                if chosen == q["correct"]:
+                    score += 1
+                    st.success(f"Q{idx + 1}: Correct! {q['explanation']} {q['citation']}")
+                else:
+                    st.error(
+                        f"Q{idx + 1}: Incorrect (Correct: {q['correct']}). "
+                        f"{q['explanation']} {q['citation']}"
+                    )
+            st.info(f"**Score: {score} / {len(quiz_data['questions'])}**")
 
 with tab_pdf:
     st.caption("Upload a PDF, enter a page number, and extract all text using PyMuPDF.")
