@@ -1,0 +1,137 @@
+[
+  {
+    "id": "easy_dc_kcl",
+    "difficulty": "easy",
+    "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "question": "What does Kirchhoff's current law (KCL) state?",
+    "expected_pages": [115],
+    "page_evidence": "Defines KCL as the sum of all currents entering and exiting a node equaling zero.",
+    "type": "concept"
+  },
+  {
+    "id": "easy_semi_depletion",
+    "difficulty": "easy",
+    "book": "Fiore_Semiconductor_Devices.pdf",
+    "question": "How is the depletion region formed in a PN junction?",
+    "expected_pages": [30],
+    "page_evidence": "Explains free electrons in N material recombining with holes in P material at the junction to form the depletion region.",
+    "type": "concept"
+  },
+  {
+    "id": "easy_semi_zener",
+    "difficulty": "easy",
+    "book": "Fiore_Semiconductor_Devices.pdf",
+    "question": "What is the purpose of a Zener diode, and how is it normally biased?",
+    "expected_pages": [47, 78],
+    "page_evidence": "Introduces Zener diode reverse-bias voltage regulation on p. 47 and Zener regulator operation on p. 78.",
+    "type": "concept"
+  },
+  {
+    "id": "easy_dc_rc_tau",
+    "difficulty": "easy",
+    "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "question": "What is the meaning of the RC time constant, and how many time constants does it take a capacitor to reach steady state?",
+    "expected_pages": [276, 277],
+    "page_evidence": "Defines the RC time constant tau in the charging equation on p. 276 and states steady-state is reached in five time constants on p. 277.",
+    "type": "concept"
+  },
+  {
+    "id": "med_dc_parallel_r",
+    "difficulty": "medium",
+    "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "question": "What happens to the total equivalent resistance as more resistors are added in parallel?",
+    "expected_pages": [113],
+    "page_evidence": "States that the equivalent resistance of parallel resistors is always smaller than the smallest resistance in the group.",
+    "type": "detail"
+  },
+  {
+    "id": "med_semi_silicon_07v",
+    "difficulty": "medium",
+    "book": "Fiore_Semiconductor_Devices.pdf",
+    "question": "Why does a forward-biased silicon diode require about 0.7 V to conduct?",
+    "expected_pages": [32],
+    "page_evidence": "Explains that the barrier potential (forward voltage drop) across the depletion region is around 0.7 V for silicon.",
+    "type": "detail"
+  },
+  {
+    "id": "med_semi_jfet_mosfet",
+    "difficulty": "medium",
+    "book": "Fiore_Semiconductor_Devices.pdf",
+    "question": "What is the key structural difference between a MOSFET and a JFET?",
+    "expected_pages": [326],
+    "page_evidence": "Explains that a MOSFET has a thin insulating layer (such as silicon dioxide) between the gate and channel with no PN junction.",
+    "type": "detail"
+  },
+  {
+    "id": "med_dc_max_power",
+    "difficulty": "medium",
+    "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "question": "Under what condition is maximum power transferred to a load?",
+    "expected_pages": [188, 190],
+    "page_evidence": "Introduces the Maximum Power Transfer Theorem on p. 188 and states maximum load power occurs when load resistance equals source internal resistance on p. 190.",
+    "type": "detail"
+  },
+  {
+    "id": "hard_dc_load_drop",
+    "difficulty": "hard",
+    "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "question": "Why does the output voltage of a real power supply drop when a heavy load draws a lot of current?",
+    "expected_pages": [171, 173],
+    "page_evidence": "Explains realistic voltage sources have internal series resistance (p. 171) that divides voltage with the load as current increases (p. 173).",
+    "type": "concept"
+  },
+  {
+    "id": "hard_semi_beta_hfe",
+    "difficulty": "hard",
+    "book": "Fiore_Semiconductor_Devices.pdf",
+    "question": "What does beta (h_FE) tell you about a BJT, and is it a constant value?",
+    "expected_pages": [94, 116],
+    "page_evidence": "Defines beta (h_FE) as IC/IB current gain on p. 94 and states on p. 116 that beta varies with temperature and collector-emitter voltage.",
+    "type": "concept"
+  },
+  {
+    "id": "hard_dc_series_parallel",
+    "difficulty": "hard",
+    "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "question": "How do you identify and analyze a series-parallel resistive circuit compared to a plain series circuit?",
+    "expected_pages": [138, 139],
+    "page_evidence": "Introduces single-source series-parallel resistive circuits and general reduction/analysis paths on pp. 138-139.",
+    "type": "concept"
+  },
+  {
+    "id": "hard_semi_qpoint_shift",
+    "difficulty": "hard",
+    "book": "Fiore_Semiconductor_Devices.pdf",
+    "question": "What is the Q-point of a BJT amplifier, and why does it shift if left unstabilized?",
+    "expected_pages": [116, 117, 127],
+    "page_evidence": "Explains beta variation with temperature/VCE causing collector current instability on pp. 116-117 and Q-point shift with beta on p. 127.",
+    "type": "concept"
+  },
+  {
+    "id": "num_dc_series_current",
+    "difficulty": "numerical",
+    "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "question": "A 12 V source is connected across a 1 kOhm and a 2.2 kOhm resistor in series. What is the circuit current?",
+    "expected_pages": [83, 84],
+    "page_evidence": "States the series current formula I = E / R_total on p. 83 and provides a series circuit calculation example on p. 84.",
+    "type": "numerical"
+  },
+  {
+    "id": "num_dc_voltage_divider",
+    "difficulty": "numerical",
+    "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "question": "In a voltage divider with R1 = 10 kOhm, R2 = 5 kOhm, and a 15 V input, what is the output voltage across R2?",
+    "expected_pages": [83, 91],
+    "page_evidence": "Gives the voltage divider rule VRx = E * Rx / R_total on p. 83 and a worked voltage divider calculation on p. 91.",
+    "type": "numerical"
+  },
+  {
+    "id": "num_dc_rc_tau",
+    "difficulty": "numerical",
+    "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+    "question": "Calculate the RC time constant when R = 4.7 kOhm and C = 10 uF.",
+    "expected_pages": [276, 279],
+    "page_evidence": "Introduces the RC charging equation with tau on p. 276 and the worked example tau = R * C on p. 279.",
+    "type": "numerical"
+  }
+]

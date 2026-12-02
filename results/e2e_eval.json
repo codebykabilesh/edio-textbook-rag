@@ -1,0 +1,130 @@
+{
+  "pipeline": "hybrid_routed",
+  "in_scope_total": 15,
+  "citation_validity_rate": 0.9333,
+  "numerical_correct": 3,
+  "numerical_total": 3,
+  "numerical_accuracy": 1.0,
+  "oos_refused": 2,
+  "oos_total": 2,
+  "oos_refusal_rate": 1.0,
+  "in_scope_results": [
+    {
+      "id": "easy_dc_kcl",
+      "difficulty": "easy",
+      "mode": "book_chat",
+      "citation_valid": true,
+      "answer_preview": "KCL states that the sum of all currents entering and exiting a node must sum to zero, or equivalently, the sum of currents entering a node m"
+    },
+    {
+      "id": "easy_semi_depletion",
+      "difficulty": "easy",
+      "mode": "book_chat",
+      "citation_valid": true,
+      "answer_preview": "The depletion region is formed when free electrons from the N material recombine with holes in the P material, leaving behind positive ions "
+    },
+    {
+      "id": "easy_semi_zener",
+      "difficulty": "easy",
+      "mode": "book_chat",
+      "citation_valid": true,
+      "answer_preview": "The Zener diode is designed to produce a stable voltage in reverse-bias condition, taking advantage of breakdown effects (Zener or avalanche"
+    },
+    {
+      "id": "easy_dc_rc_tau",
+      "difficulty": "easy",
+      "mode": "book_chat",
+      "citation_valid": true,
+      "answer_preview": "The RC time constant \u03c4 = RC determines the rate at which a capacitor charges or discharges. A capacitor reaches steady state in approximatel"
+    },
+    {
+      "id": "med_dc_parallel_r",
+      "difficulty": "medium",
+      "mode": "book_chat",
+      "citation_valid": true,
+      "answer_preview": "The total equivalent resistance decreases as more resistors are added in parallel. (Fiore_DC_Electrical_Circuit_Analysis.pdf, p. 113)"
+    },
+    {
+      "id": "med_semi_silicon_07v",
+      "difficulty": "medium",
+      "mode": "book_chat",
+      "citation_valid": true,
+      "answer_preview": "The forward voltage drop of a silicon diode is approximately 0.7 volts, as indicated in Figure 2.5 and Figure 2.6, which show the characteri"
+    },
+    {
+      "id": "med_semi_jfet_mosfet",
+      "difficulty": "medium",
+      "mode": "book_chat",
+      "citation_valid": false,
+      "answer_preview": "The MOSFET has a gate insulated from the channel by a thin layer of oxide, whereas the JFET has a gate junction directly on the channel."
+    },
+    {
+      "id": "med_dc_max_power",
+      "difficulty": "medium",
+      "mode": "book_chat",
+      "citation_valid": true,
+      "answer_preview": "Maximum power transferred to a load occurs when the load resistance is equal to the internal resistance of the driving source. (Fiore_DC_Ele"
+    },
+    {
+      "id": "hard_dc_load_drop",
+      "difficulty": "hard",
+      "mode": "book_chat",
+      "citation_valid": true,
+      "answer_preview": "Real world sources do not behave like ideal sources. For example, if we were to place a solid bar of copper across the terminals of a voltag"
+    },
+    {
+      "id": "hard_semi_beta_hfe",
+      "difficulty": "hard",
+      "mode": "book_chat",
+      "citation_valid": true,
+      "answer_preview": "Beta (\u03b2 or hFE) represents the ratio of collector current to base current (IC/IB), indicating the current gain of a BJT. It is not a constan"
+    },
+    {
+      "id": "hard_dc_series_parallel",
+      "difficulty": "hard",
+      "mode": "book_chat",
+      "citation_valid": true,
+      "answer_preview": "To identify and analyze a series-parallel resistive circuit, one must recognize that it is neither a simple series nor a simple parallel cir"
+    },
+    {
+      "id": "hard_semi_qpoint_shift",
+      "difficulty": "hard",
+      "mode": "book_chat",
+      "citation_valid": true,
+      "answer_preview": "The Q-point refers to the DC operating point of a BJT amplifier, defined by collector current (IC) and collector-emitter voltage (VCE). It s"
+    },
+    {
+      "id": "num_dc_series_current",
+      "difficulty": "numerical",
+      "mode": "calculator",
+      "citation_valid": true,
+      "answer_preview": "3.75 mA (Series Circuit Current)"
+    },
+    {
+      "id": "num_dc_voltage_divider",
+      "difficulty": "numerical",
+      "mode": "calculator",
+      "citation_valid": true,
+      "answer_preview": "5 V (Voltage Divider Rule)"
+    },
+    {
+      "id": "num_dc_rc_tau",
+      "difficulty": "numerical",
+      "mode": "calculator",
+      "citation_valid": true,
+      "answer_preview": "47 ms (RC Time Constant)"
+    }
+  ],
+  "oos_results": [
+    {
+      "id": "oos_capital_france",
+      "refused_cleanly": true,
+      "answer": "I cannot find the answer to this question in the provided textbook passages."
+    },
+    {
+      "id": "oos_sourdough_recipe",
+      "refused_cleanly": true,
+      "answer": "I cannot find the answer to this question in the provided textbook passages."
+    }
+  ]
+}

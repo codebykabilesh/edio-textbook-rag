@@ -1,0 +1,1188 @@
+{
+  "retriever": "hybrid_rerank",
+  "k": 5,
+  "overall": {
+    "hits": 10,
+    "total": 15,
+    "hit_rate": 0.6667,
+    "mrr": 0.3533
+  },
+  "by_difficulty": {
+    "easy": {
+      "hits": 4,
+      "total": 4,
+      "hit_rate": 1.0,
+      "mrr": 0.675
+    },
+    "medium": {
+      "hits": 2,
+      "total": 4,
+      "hit_rate": 0.5,
+      "mrr": 0.3
+    },
+    "hard": {
+      "hits": 3,
+      "total": 4,
+      "hit_rate": 0.75,
+      "mrr": 0.3
+    },
+    "numerical": {
+      "hits": 1,
+      "total": 3,
+      "hit_rate": 0.3333,
+      "mrr": 0.0667
+    }
+  },
+  "by_book": {
+    "Fiore_DC_Electrical_Circuit_Analysis.pdf": {
+      "hits": 5,
+      "total": 9,
+      "hit_rate": 0.5556,
+      "mrr": 0.3222
+    },
+    "Fiore_Semiconductor_Devices.pdf": {
+      "hits": 5,
+      "total": 6,
+      "hit_rate": 0.8333,
+      "mrr": 0.4
+    }
+  },
+  "results": [
+    {
+      "id": "easy_dc_kcl",
+      "difficulty": "easy",
+      "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+      "question": "What does Kirchhoff's current law (KCL) state?",
+      "expected_pages": [
+        115
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "top_k": [
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          115
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          115
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          117
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          115
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          176
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 115,
+          "section": "4.4 Kirchhoff's Current Law",
+          "score": 0.997993,
+          "preview_100": "Chapter 4: Parallel Resistive Circuits \u2014 4.4 Kirchhoff's Current Law 4.4 Kirchhoff's Current Law (KC"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 115,
+          "section": "4.4 Kirchhoff's Current Law",
+          "score": 0.980672,
+          "preview_100": "Chapter 4: Parallel Resistive Circuits \u2014 4.4 Kirchhoff's Current Law Recalling that a node is a conn"
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 117,
+          "section": "4.5 Parallel Analysis",
+          "score": 0.973701,
+          "preview_100": "Chapter 4: Parallel Resistive Circuits \u2014 4.5 Parallel Analysis 4.5 Parallel Analysis Keeping in mind"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 115,
+          "section": "4.4 Kirchhoff's Current Law",
+          "score": 0.932451,
+          "preview_100": "Chapter 4: Parallel Resistive Circuits \u2014 4.4 Kirchhoff's Current Law Just as series circuits follow "
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 176,
+          "section": "6.2 Source Conversions",
+          "score": 0.806687,
+          "preview_100": "Chapter 6: Analysis Theorems and Techniques \u2014 6.2 Source Conversions We can now take this voltage an"
+        }
+      ]
+    },
+    {
+      "id": "easy_semi_depletion",
+      "difficulty": "easy",
+      "book": "Fiore_Semiconductor_Devices.pdf",
+      "question": "How is the depletion region formed in a PN junction?",
+      "expected_pages": [
+        30
+      ],
+      "hit": true,
+      "first_hit_rank": 2,
+      "top_k": [
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          267
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          30
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          90
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          55
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          32
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 267,
+          "section": "10.2 JFET Internals",
+          "score": 0.981565,
+          "preview_100": "Chapter 10: Junction Field Effect Transistors (JFETs) \u2014 10.2 JFET Internals What's particularly inte"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 30,
+          "section": "2.2 The PN Junction",
+          "score": 0.957146,
+          "preview_100": "Chapter 2: PN Junctions and Diodes \u2014 2.2 The PN Junction 2.2 The PN Junction If we were to create a "
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 90,
+          "section": "4.2 The Bipolar Junction Transistor",
+          "score": 0.8824,
+          "preview_100": "Chapter 4: Bipolar Junction Transistors (BJTs) \u2014 4.2 The Bipolar Junction Transistor 4.2 The Bipolar"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 55,
+          "section": "2.5 Other Types of Diodes",
+          "score": 0.869921,
+          "preview_100": "Chapter 2: PN Junctions and Diodes \u2014 2.5 Other Types of Diodes Varactors are used in reverse-bias mo"
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 32,
+          "section": "2.2 The PN Junction",
+          "score": 0.868483,
+          "preview_100": "Chapter 2: PN Junctions and Diodes \u2014 2.2 The PN Junction If the voltage source polarity is reversed "
+        }
+      ]
+    },
+    {
+      "id": "easy_semi_zener",
+      "difficulty": "easy",
+      "book": "Fiore_Semiconductor_Devices.pdf",
+      "question": "What is the purpose of a Zener diode, and how is it normally biased?",
+      "expected_pages": [
+        47,
+        78
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "top_k": [
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          47
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          78
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          47
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          111
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          48
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 47,
+          "section": "2.5 Other Types of Diodes",
+          "score": 0.979461,
+          "preview_100": "Chapter 2: PN Junctions and Diodes \u2014 2.5 Other Types of Diodes The Zener diode behaves like an ordin"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 78,
+          "section": "3.2 Rectification",
+          "score": 0.90069,
+          "preview_100": "Chapter 3: Diode Applications \u2014 3.2 Rectification The operation of the Zener regulator is fairly str"
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 47,
+          "section": "2.5 Other Types of Diodes",
+          "score": 0.777749,
+          "preview_100": "Chapter 2: PN Junctions and Diodes \u2014 2.5 Other Types of Diodes Instead of modeling the Zener as an o"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 111,
+          "section": "4.7 BJT Switching and Driver Applications",
+          "score": 0.773551,
+          "preview_100": "Chapter 4: Bipolar Junction Transistors (BJTs) \u2014 4.7 BJT Switching and Driver Applications A Zener F"
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 48,
+          "section": "2.5 Other Types of Diodes",
+          "score": 0.489886,
+          "preview_100": "Chapter 2: PN Junctions and Diodes \u2014 2.5 Other Types of Diodes Example 2.6 Figure 2.23 Schematic for"
+        }
+      ]
+    },
+    {
+      "id": "easy_dc_rc_tau",
+      "difficulty": "easy",
+      "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+      "question": "What is the meaning of the RC time constant, and how many time constants does it take a capacitor to reach steady state?",
+      "expected_pages": [
+        276,
+        277
+      ],
+      "hit": true,
+      "first_hit_rank": 5,
+      "top_k": [
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          275
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          280
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          279
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          278
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          277
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 275,
+          "section": "8.4 Transient Response of RC Circuits",
+          "score": 0.994697,
+          "preview_100": "Chapter 8: Capacitors \u2014 8.4 Transient Response of RC Circuits Figure 8.25 Normalized charge and disc"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 280,
+          "section": "8.4 Transient Response of RC Circuits",
+          "score": 0.988533,
+          "preview_100": "Chapter 8: Capacitors \u2014 8.4 Transient Response of RC Circuits Determine the charging time constant, "
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 279,
+          "section": "8.4 Transient Response of RC Circuits",
+          "score": 0.985818,
+          "preview_100": "Chapter 8: Capacitors \u2014 8.4 Transient Response of RC Circuits We begin with the charge time constant"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 278,
+          "section": "8.4 Transient Response of RC Circuits",
+          "score": 0.977213,
+          "preview_100": "Chapter 8: Capacitors \u2014 8.4 Transient Response of RC Circuits Determine the charging time constant, "
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 277,
+          "section": "8.4 Transient Response of RC Circuits",
+          "score": 0.975035,
+          "preview_100": "Chapter 8: Capacitors \u2014 8.4 Transient Response of RC Circuits Steady-state will be reached in five t"
+        }
+      ]
+    },
+    {
+      "id": "med_dc_parallel_r",
+      "difficulty": "medium",
+      "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+      "question": "What happens to the total equivalent resistance as more resistors are added in parallel?",
+      "expected_pages": [
+        113
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "top_k": [
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          146
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          116
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          118
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          112
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          124
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 146,
+          "section": "5.4 Series-Parallel Analysis",
+          "score": 0.982021,
+          "preview_100": "Chapter 5: Series-Parallel Resistive Circuits \u2014 5.4 Series-Parallel Analysis As the circuit grows, m"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 116,
+          "section": "4.4 Kirchhoff's Current Law",
+          "score": 0.977454,
+          "preview_100": "Chapter 4: Parallel Resistive Circuits \u2014 4.4 Kirchhoff's Current Law The current through each of the"
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 118,
+          "section": "4.5 Parallel Analysis",
+          "score": 0.96599,
+          "preview_100": "Chapter 4: Parallel Resistive Circuits \u2014 4.5 Parallel Analysis \u2022 If the problem concerns determining"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 112,
+          "section": "4.3 Combining Parallel Components",
+          "score": 0.950841,
+          "preview_100": "Chapter 4: Parallel Resistive Circuits \u2014 4.3 Combining Parallel Components \u03c1l Now we can see that th"
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 124,
+          "section": "4.5 Parallel Analysis",
+          "score": 0.943306,
+          "preview_100": "Chapter 4: Parallel Resistive Circuits \u2014 4.5 Parallel Analysis And finally, R4 = 1/G4, thus R4 = 300"
+        }
+      ]
+    },
+    {
+      "id": "med_semi_silicon_07v",
+      "difficulty": "medium",
+      "book": "Fiore_Semiconductor_Devices.pdf",
+      "question": "Why does a forward-biased silicon diode require about 0.7 V to conduct?",
+      "expected_pages": [
+        32
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "top_k": [
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          81
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          44
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          39
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          49
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          84
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 81,
+          "section": "3.3 Clippers",
+          "score": 0.991306,
+          "preview_100": "Chapter 3: Diode Applications \u2014 3.3 Clippers The simplest form of clipper places a diode (or two par"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 44,
+          "section": "2.4 Diode Circuit Models",
+          "score": 0.976315,
+          "preview_100": "Chapter 2: PN Junctions and Diodes \u2014 2.4 Diode Circuit Models Example 2.3 Figure 2.17 Schematic for "
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 39,
+          "section": "2.4 Diode Circuit Models",
+          "score": 0.975596,
+          "preview_100": "Chapter 2: PN Junctions and Diodes \u2014 2.4 Diode Circuit Models The first approximation is the simples"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 49,
+          "section": "2.5 Other Types of Diodes",
+          "score": 0.970731,
+          "preview_100": "Chapter 2: PN Junctions and Diodes \u2014 2.5 Other Types of Diodes The LED has displaced traditional inc"
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 84,
+          "section": "3.4 Clampers",
+          "score": 0.96195,
+          "preview_100": "Chapter 3: Diode Applications \u2014 3.4 Clampers Of course, circuits are never perfect. First, the forwa"
+        }
+      ]
+    },
+    {
+      "id": "med_semi_jfet_mosfet",
+      "difficulty": "medium",
+      "book": "Fiore_Semiconductor_Devices.pdf",
+      "question": "What is the key structural difference between a MOSFET and a JFET?",
+      "expected_pages": [
+        326
+      ],
+      "hit": true,
+      "first_hit_rank": 5,
+      "top_k": [
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          266
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          325
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          266
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          348
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          326
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 266,
+          "section": "10.1 Introduction",
+          "score": 0.872158,
+          "preview_100": "Chapter 10: Junction Field Effect Transistors (JFETs) \u2014 10.1 Introduction It is best not to think of"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 325,
+          "section": "12.1 Introduction",
+          "score": 0.759569,
+          "preview_100": "Chapter 12: Metal Oxide Semiconductor FETs (MOSFETs) \u2014 12.1 Introduction 12.1 Introduction The MOSFE"
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 266,
+          "section": "10.1 Introduction",
+          "score": 0.683922,
+          "preview_100": "Chapter 10: Junction Field Effect Transistors (JFETs) \u2014 10.1 Introduction 10.1 Introduction The fiel"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 348,
+          "section": "13.1 Introduction",
+          "score": 0.616559,
+          "preview_100": "Chapter 13: MOSFET Small Signal Amplifiers \u2014 13.1 Introduction 13.1 Introduction MOSFETs can be used"
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 326,
+          "section": "12.2 The DE-MOSFET",
+          "score": 0.49725,
+          "preview_100": "Chapter 12: Metal Oxide Semiconductor FETs (MOSFETs) \u2014 12.2 The DE-MOSFET The dashed lines represent"
+        }
+      ]
+    },
+    {
+      "id": "med_dc_max_power",
+      "difficulty": "medium",
+      "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+      "question": "Under what condition is maximum power transferred to a load?",
+      "expected_pages": [
+        188,
+        190
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "top_k": [
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          190
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          191
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          361
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          188
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          190
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 190,
+          "section": "6.6 Maximum Power Transfer Theorem",
+          "score": 0.988429,
+          "preview_100": "Chapter 6: Analysis Theorems and Techniques \u2014 6.6 Maximum Power Transfer Theorem While matching the "
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 191,
+          "section": "6.6 Maximum Power Transfer Theorem",
+          "score": 0.968228,
+          "preview_100": "Chapter 6: Analysis Theorems and Techniques \u2014 6.6 Maximum Power Transfer Theorem product, however, i"
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 361,
+          "section": "B: Methods of Solution of Linear Simultaneous Equations",
+          "score": 0.938421,
+          "preview_100": "Chapter 10: Magnetic Circuits and Transformers \u2014 B: Methods of Solution of Linear Simultaneous Equat"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 188,
+          "section": "6.6 Maximum Power Transfer Theorem",
+          "score": 0.936102,
+          "preview_100": "Chapter 6: Analysis Theorems and Techniques \u2014 6.6 Maximum Power Transfer Theorem We now have an equa"
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 190,
+          "section": "6.6 Maximum Power Transfer Theorem",
+          "score": 0.891276,
+          "preview_100": "Chapter 6: Analysis Theorems and Techniques \u2014 6.6 Maximum Power Transfer Theorem A close examination"
+        }
+      ]
+    },
+    {
+      "id": "hard_dc_load_drop",
+      "difficulty": "hard",
+      "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+      "question": "Why does the output voltage of a real power supply drop when a heavy load draws a lot of current?",
+      "expected_pages": [
+        171,
+        173
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "top_k": [
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          78
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          78
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          255
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          380
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          130
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 78,
+          "section": "3.2 Rectification",
+          "score": 0.938835,
+          "preview_100": "Chapter 3: Diode Applications \u2014 3.2 Rectification The operation of the Zener regulator is fairly str"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 78,
+          "section": "3.2 Rectification",
+          "score": 0.879791,
+          "preview_100": "Chapter 3: Diode Applications \u2014 3.2 Rectification Figure 3.21 Dual output full-wave bridge rectifier"
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 255,
+          "section": "9.3 Extensions and Refinements",
+          "score": 0.788627,
+          "preview_100": "Chapter 9: BJT Class B Power Amplifiers \u2014 9.3 Extensions and Refinements will get hotter, which mean"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 380,
+          "section": "14.4 Output Configurations",
+          "score": 0.580536,
+          "preview_100": "Chapter 14: Class D Power Amplifiers \u2014 14.4 Output Configurations The bottom line is that, in order "
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 130,
+          "section": "5.5 Feedback Biasing",
+          "score": 0.505711,
+          "preview_100": "Chapter 5: BJT Biasing \u2014 5.5 Feedback Biasing To understand how feedback works, assume that a curren"
+        }
+      ]
+    },
+    {
+      "id": "hard_semi_beta_hfe",
+      "difficulty": "hard",
+      "book": "Fiore_Semiconductor_Devices.pdf",
+      "question": "What does beta (h_FE) tell you about a BJT, and is it a constant value?",
+      "expected_pages": [
+        94,
+        116
+      ],
+      "hit": true,
+      "first_hit_rank": 2,
+      "top_k": [
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          288
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          94
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          99
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          277
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          158
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 288,
+          "section": "10.4 JFET Biasing",
+          "score": 0.236037,
+          "preview_100": "Chapter 10: Junction Field Effect Transistors (JFETs) \u2014 10.4 JFET Biasing ID Figure 10.22 Variation "
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 94,
+          "section": "4.2 The Bipolar Junction Transistor",
+          "score": 0.116336,
+          "preview_100": "Chapter 4: Bipolar Junction Transistors (BJTs) \u2014 4.2 The Bipolar Junction Transistor Based on the fo"
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 99,
+          "section": "4.4 BJT Data Sheet Interpretation",
+          "score": 0.111455,
+          "preview_100": "Chapter 4: Bipolar Junction Transistors (BJTs) \u2014 4.4 BJT Data Sheet Interpretation In Figure 4.13b w"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 277,
+          "section": "10.4 JFET Biasing",
+          "score": 0.051496,
+          "preview_100": "Chapter 10: Junction Field Effect Transistors (JFETs) \u2014 10.4 JFET Biasing While the computation for "
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 158,
+          "section": "7.1 Introduction",
+          "score": 0.024121,
+          "preview_100": "Chapter 7: BJT Small Signal Amplifiers \u2014 7.1 Introduction 7.1 Introduction In the prior chapter we d"
+        }
+      ]
+    },
+    {
+      "id": "hard_dc_series_parallel",
+      "difficulty": "hard",
+      "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+      "question": "How do you identify and analyze a series-parallel resistive circuit compared to a plain series circuit?",
+      "expected_pages": [
+        138,
+        139
+      ],
+      "hit": true,
+      "first_hit_rank": 2,
+      "top_k": [
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          140
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          138
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          143
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          143
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          170
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 140,
+          "section": "5.3 Simplifying Series-Parallel Components",
+          "score": 0.987313,
+          "preview_100": "Chapter 5: Series-Parallel Resistive Circuits \u2014 5.3 Simplifying Series-Parallel Components \u2022 Identif"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 138,
+          "section": "5.1 Introduction",
+          "score": 0.968909,
+          "preview_100": "Chapter 5: Series-Parallel Resistive Circuits \u2014 5.1 Introduction To begin with, there are infinite v"
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 143,
+          "section": "5.4 Series-Parallel Analysis",
+          "score": 0.968884,
+          "preview_100": "Chapter 5: Series-Parallel Resistive Circuits \u2014 5.4 Series-Parallel Analysis 5.4 Series-Parallel Ana"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 143,
+          "section": "5.4 Series-Parallel Analysis",
+          "score": 0.958306,
+          "preview_100": "Chapter 5: Series-Parallel Resistive Circuits \u2014 5.4 Series-Parallel Analysis What is true is that re"
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 170,
+          "section": "6.1 Introduction",
+          "score": 0.83911,
+          "preview_100": "Chapter 6: Analysis Theorems and Techniques \u2014 6.1 Introduction 6.1 Introduction As presented in the "
+        }
+      ]
+    },
+    {
+      "id": "hard_semi_qpoint_shift",
+      "difficulty": "hard",
+      "book": "Fiore_Semiconductor_Devices.pdf",
+      "question": "What is the Q-point of a BJT amplifier, and why does it shift if left unstabilized?",
+      "expected_pages": [
+        116,
+        117,
+        127
+      ],
+      "hit": true,
+      "first_hit_rank": 5,
+      "top_k": [
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          182
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          202
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          232
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          215
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          117
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 182,
+          "section": "7.4 Common Collector Amplifier",
+          "score": 0.859023,
+          "preview_100": "Chapter 7: BJT Small Signal Amplifiers \u2014 7.4 Common Collector Amplifier The first thing that might l"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 202,
+          "section": "8.3 Class A Operation and Load Lines",
+          "score": 0.834603,
+          "preview_100": "Chapter 8: BJT Class A Power Amplifiers \u2014 8.3 Class A Operation and Load Lines Figure 8.3 AC load li"
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 232,
+          "section": "9.2 The Class B Configuration",
+          "score": 0.810984,
+          "preview_100": "Chapter 9: BJT Class B Power Amplifiers \u2014 9.2 The Class B Configuration The basic idea of class B is"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 215,
+          "section": "8.4 Loudspeakers",
+          "score": 0.611047,
+          "preview_100": "Chapter 8: BJT Class A Power Amplifiers \u2014 8.4 Loudspeakers Another way of looking at the issue of ph"
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 117,
+          "section": "5.2 The Need For Biasing",
+          "score": 0.487558,
+          "preview_100": "Chapter 5: BJT Biasing \u2014 5.2 The Need For Biasing an amplifier. For example, it could make the gain "
+        }
+      ]
+    },
+    {
+      "id": "num_dc_series_current",
+      "difficulty": "numerical",
+      "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+      "question": "A 12 V source is connected across a 1 kOhm and a 2.2 kOhm resistor in series. What is the circuit current?",
+      "expected_pages": [
+        83,
+        84
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "top_k": [
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          316
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          149
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          89
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          186
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          145
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 316,
+          "section": "9.5 Transient Response of RL Circuits",
+          "score": 0.84985,
+          "preview_100": "Chapter 9: Inductors \u2014 9.5 Transient Response of RL Circuits An example of producing a discharge vol"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 149,
+          "section": "5.4 Series-Parallel Analysis",
+          "score": 0.572795,
+          "preview_100": "Chapter 5: Series-Parallel Resistive Circuits \u2014 5.4 Series-Parallel Analysis The source voltage and "
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 89,
+          "section": "3.7 Series Analysis",
+          "score": 0.138177,
+          "preview_100": "Chapter 3: Series Resistive Circuits \u2014 3.7 Series Analysis The first step here would be to note that"
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 186,
+          "section": "6.4 Th\u00e9venin's Theorem",
+          "score": 0.067367,
+          "preview_100": "Chapter 6: Analysis Theorems and Techniques \u2014 6.4 Th\u00e9venin's Theorem Example 6.6 Figure 6.26 Circuit"
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 145,
+          "section": "5.4 Series-Parallel Analysis",
+          "score": 0.063713,
+          "preview_100": "Chapter 5: Series-Parallel Resistive Circuits \u2014 5.4 Series-Parallel Analysis And for the second resi"
+        }
+      ]
+    },
+    {
+      "id": "num_dc_voltage_divider",
+      "difficulty": "numerical",
+      "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+      "question": "In a voltage divider with R1 = 10 kOhm, R2 = 5 kOhm, and a 15 V input, what is the output voltage across R2?",
+      "expected_pages": [
+        83,
+        91
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "top_k": [
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          128
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          129
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          44
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          273
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          117
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 128,
+          "section": "5.4 Voltage Divider Bias",
+          "score": 0.996218,
+          "preview_100": "Chapter 5: BJT Biasing \u2014 5.4 Voltage Divider Bias subscript) voltages have changed. For example, VB "
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 129,
+          "section": "5.4 Voltage Divider Bias",
+          "score": 0.978645,
+          "preview_100": "Chapter 5: BJT Biasing \u2014 5.4 Voltage Divider Bias Method Two Here we will determine all voltages wit"
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 44,
+          "section": "2.4 Diode Circuit Models",
+          "score": 0.95874,
+          "preview_100": "Chapter 2: PN Junctions and Diodes \u2014 2.4 Diode Circuit Models Example 2.3 Figure 2.17 Schematic for "
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 273,
+          "section": "8.3 Initial and Steady-State Analysis of RC Circuits",
+          "score": 0.542482,
+          "preview_100": "Chapter 8: Capacitors \u2014 8.3 Initial and Steady-State Analysis of RC Circuits Continuing with the exa"
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 117,
+          "section": "4.4 Kirchhoff's Current Law",
+          "score": 0.540962,
+          "preview_100": "Chapter 4: Parallel Resistive Circuits \u2014 4.4 Kirchhoff's Current Law R2 R1+R2 I R1 = I Total Figure "
+        }
+      ]
+    },
+    {
+      "id": "num_dc_rc_tau",
+      "difficulty": "numerical",
+      "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+      "question": "Calculate the RC time constant when R = 4.7 kOhm and C = 10 uF.",
+      "expected_pages": [
+        276,
+        279
+      ],
+      "hit": true,
+      "first_hit_rank": 5,
+      "top_k": [
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          275
+        ],
+        [
+          "Fiore_Semiconductor_Devices.pdf",
+          68
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          280
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          281
+        ],
+        [
+          "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          276
+        ]
+      ],
+      "retrieved": [
+        {
+          "rank": 1,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 275,
+          "section": "8.4 Transient Response of RC Circuits",
+          "score": 0.348564,
+          "preview_100": "Chapter 8: Capacitors \u2014 8.4 Transient Response of RC Circuits Figure 8.25 Normalized charge and disc"
+        },
+        {
+          "rank": 2,
+          "book": "Fiore_Semiconductor_Devices.pdf",
+          "page": 68,
+          "section": "3.2 Rectification",
+          "score": 0.23545,
+          "preview_100": "Chapter 3: Diode Applications \u2014 3.2 Rectification One way of looking at the inclusion of the smoothi"
+        },
+        {
+          "rank": 3,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 280,
+          "section": "8.4 Transient Response of RC Circuits",
+          "score": 0.20945,
+          "preview_100": "Chapter 8: Capacitors \u2014 8.4 Transient Response of RC Circuits Determine the charging time constant, "
+        },
+        {
+          "rank": 4,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 281,
+          "section": "8.4 Transient Response of RC Circuits",
+          "score": 0.20717,
+          "preview_100": "Chapter 8: Capacitors \u2014 8.4 Transient Response of RC Circuits \u2212t V C(t)= E (1\u2212\u03f5 \u03c4) \u2212100 ms V C (100m"
+        },
+        {
+          "rank": 5,
+          "book": "Fiore_DC_Electrical_Circuit_Analysis.pdf",
+          "page": 276,
+          "section": "8.4 Transient Response of RC Circuits",
+          "score": 0.195121,
+          "preview_100": "Chapter 8: Capacitors \u2014 8.4 Transient Response of RC Circuits Given the circuit of Figure 8.26, assu"
+        }
+      ]
+    }
+  ]
+}

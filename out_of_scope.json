@@ -1,0 +1,12 @@
+[
+  {
+    "id": "oos_capital_france",
+    "question": "What is the capital of France?",
+    "reason": "General geography question unrelated to electrical circuit analysis or semiconductor devices."
+  },
+  {
+    "id": "oos_sourdough_recipe",
+    "question": "How do you bake sourdough bread from scratch?",
+    "reason": "Culinary question outside the scope of both textbooks."
+  }
+]
