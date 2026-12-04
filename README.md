@@ -1,4 +1,4 @@
-# EDIO Textbook RAG & SymPy Calculator
+# Textbook RAG & SymPy Calculator
 
 A grounded Q&A and electronics calculation assistant over two James Fiore textbooks:
 - `Fiore_DC_Electrical_Circuit_Analysis.pdf`
@@ -10,7 +10,7 @@ A grounded Q&A and electronics calculation assistant over two James Fiore textbo
 |---|---|---|
 | **PDF Parsing & Preview** | PyMuPDF (`pymupdf`) | TOC-mapped, page-bounded chunking + live PNG page previews |
 | **Embeddings** | `BAAI/bge-small-en-v1.5` | L2-normalized dense embeddings (cosine similarity) |
-| **Vector Database** | **ChromaDB** (`chroma_db/`) | Persistent vector store (`edio_textbooks` collection, 1,423 vectors) |
+| **Vector Database** | **ChromaDB** (`chroma_db/`) | Persistent vector store (`textbooks` collection, 1,423 vectors) |
 | **Lexical Index** | **BM25Okapi** (`bm25_index.pkl`) | Persisted keyword index with electronics unit/symbol tokenizer |
 | **LLM** | NVIDIA Nemotron (`nvidia/nemotron-3.5-lightning-30b-a3b`) | Grounded `[1]–[5]` ID-cited answers & JSON formula extraction |
 | **Symbolic Math** | SymPy | Exact formula solving, SI unit conversion, and cross-checking |
@@ -20,7 +20,7 @@ A grounded Q&A and electronics calculation assistant over two James Fiore textbo
 
 ## Architecture
 
-![EDIO System Architecture](architecture.png)
+![System Architecture](architecture.png)
 
 
 
@@ -28,8 +28,8 @@ A grounded Q&A and electronics calculation assistant over two James Fiore textbo
 
 ### 1. Clone & Create a Virtual Environment
 ```powershell
-git clone https://github.com/codebykabilesh/edio-textbook-rag.git
-cd edio-textbook-rag
+git clone https://github.com/codebykabilesh/textbook-rag.git
+cd textbook-rag
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
